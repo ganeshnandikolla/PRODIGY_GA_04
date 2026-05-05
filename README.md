@@ -39,4 +39,4 @@ pix2pix uses Conditional GAN where:
 Successfully implemented image-to-image translation using cGAN.
 
 ## 👨‍💻 Author
-L Sai Rakesh# PRODIGY_GA_04
+N.V.S.M.GANESH# PRODIGY_GA_04
